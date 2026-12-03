@@ -9,12 +9,21 @@ jobs:
     permissions:
       contents: write
     steps:
+      - name: Check out the repaint script
+        uses: actions/checkout@v7
+        with:
+          path: repo
+
       # Pinned to the commit of v5.3.2, so a change upstream cannot reach this repository unreviewed.
       - name: Generate the SVGs
         uses: abozanona/pacman-contribution-graph@7332e1de7903ab780c3692a4127a59cc13872daa
         with:
           github_user_name: ${{ github.repository_owner }}
           games: pacman
+
+      # The generator only has GitHub's green themes: repaint them in the banner's ink-and-paper palette.
+      - name: Repaint in black and white
+        run: python3 repo/scripts/pacman_mono.py dist/pacman-contribution-graph.svg dist/pacman-contribution-graph-dark.svg
 
       - name: Publish them to the output branch
         env:

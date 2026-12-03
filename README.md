@@ -108,10 +108,7 @@ Most of my professional work lives in private repositories, so the public ones h
 ## Contributions
 
 <div align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JotaFon/JotaFon/output/pacman-contribution-graph-dark.svg">
 <img src="https://raw.githubusercontent.com/JotaFon/JotaFon/output/pacman-contribution-graph.svg" alt="Pac-Man eating my GitHub contribution graph" width="880">
-</picture>
 </div>
 
 <br>
